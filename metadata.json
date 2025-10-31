@@ -1,0 +1,7 @@
+{
+  "name": "AI Traffic Analyzer",
+  "description": "Upload a traffic video or use a live camera feed to analyze vehicle data in real-time. The application identifies vehicle types and license plates, displays the information, and allows you to export the data as a CSV file.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
